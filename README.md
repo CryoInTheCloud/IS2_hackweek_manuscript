@@ -1,4 +1,4 @@
-# IS2_hackweek_manuscript
+# CryoCloud JupyterHub and Slack usage for Scheick et al. (submitted)
 
 Data and code to reproduce **Figure 2** in Scheick et al. *“Ten simple rules to increase the usability of Earth observation mission datasets.”
 
@@ -18,15 +18,30 @@ This repository contains the datasets and code used to generate Figure 2 in the 
 
 ## 🚀 Getting Started
 
-### Prerequisites
+## 🔧 Environment Setup
 
-Create Python environment with required packages.
+This repository uses a Conda environment defined in `environment.yml`, which includes all required dependencies to run the notebook, including Jupyter, MyST, and interactive matplotlib support.
 
-You can install common dependencies with:
+### Create the environment
+
+From the root of the repository, run:
 
 ```bash
-pip install -r requirements.txt
+conda env create -f environment.yml
 ```
+
+Activate the environment
+
+```bash
+conda activate is2_hackweek_manuscript
+```
+
+Launch Jupyter:
+```bash
+jupyter lab
+```
+
+You can now open and run `usage_is2paper.ipynb`.
 
 ## 🛠️ Output
 
